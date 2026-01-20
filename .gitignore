@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+data/
+experiments/*.csv
+experiments/*.json
+!experiments/controlled_update_summary.json
+.DS_Store

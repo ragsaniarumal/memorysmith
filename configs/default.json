@@ -1,0 +1,13 @@
+{
+  "budgets": [
+    25,
+    50,
+    100
+  ],
+  "retrieval_k": 5,
+  "selective_memory": {
+    "importance_weight": 0.6,
+    "novelty_weight": 0.3,
+    "recency_weight": 0.1
+  }
+}
