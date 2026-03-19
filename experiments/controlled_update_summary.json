@@ -1,0 +1,39 @@
+{
+  "current": {
+    "city": "Mumbai",
+    "favorite_activity": "pottery"
+  },
+  "city_history": [
+    {
+      "key": "city",
+      "value": "Pune",
+      "source_id": "D1:4",
+      "active": false,
+      "superseded_by": "D5:3"
+    },
+    {
+      "key": "city",
+      "value": "Mumbai",
+      "source_id": "D5:3",
+      "active": true,
+      "superseded_by": null
+    }
+  ],
+  "activity_history": [
+    {
+      "key": "favorite_activity",
+      "value": "running",
+      "source_id": "D2:7",
+      "active": false,
+      "superseded_by": "D8:2"
+    },
+    {
+      "key": "favorite_activity",
+      "value": "pottery",
+      "source_id": "D8:2",
+      "active": true,
+      "superseded_by": null
+    }
+  ],
+  "note": "Controlled state-update demo; not a LoCoMo benchmark result."
+}
